@@ -1,0 +1,49 @@
+{
+    "Jill": {
+        "age": 26,
+        "connection": {
+            "friend": "Zalika",
+            "partner": "John"
+        },
+        "job": "Biologist"
+    },
+    "John": {
+        "age": 27,
+        "connection": {
+            "partner": "Jill"
+        },
+        "job": "Writer"
+    },
+    "Lila": {
+        "age": "",
+        "connection": "",
+        "job": ""
+    },
+    "Nash": {
+        "age": 34,
+        "connection": {
+            "cousin": "John",
+            "landlord": "Zalika"
+        },
+        "job": "Chef"
+    },
+    "Nelly": {
+        "age": 22,
+        "connection": "",
+        "job": "Student"
+    },
+    "Zalika": {
+        "age": 28,
+        "connection": {
+            "friend": "Jill"
+        },
+        "job": "Artist"
+    },
+    "Zara": {
+        "age": 22,
+        "connection": {
+            "friend": "Lila"
+        },
+        "job": "Student"
+    }
+}
